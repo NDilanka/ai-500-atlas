@@ -1,0 +1,18 @@
+{
+  "name": "ai-500-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-500 Brand & Agent-Readiness Atlas powered by Context.dev",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "validate:domains": "node scripts/validate-domains.mjs",
+    "audit:dry-run": "node src/audit/cli.mjs --limit 5 --out data/dry-run-sample.json",
+    "build:atlas": "node scripts/build-atlas-data.mjs",
+    "build:roadmap": "node scripts/generate-roadmap.mjs",
+    "render:visuals": "python scripts/render_visuals.py"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

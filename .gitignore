@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.vercel/
+.audit-checkpoint.json
+.audit-500-checkpoint.json
+data/.audit-*.json
+__pycache__/
+*.log
+.tmp-*
+renders/_tmp/
+renders/*.png

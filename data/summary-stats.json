@@ -1,0 +1,489 @@
+{
+  "schemaVersion": "ai-500-summary-stats.v1",
+  "generatedAt": "2026-12-11T08:07:02.862Z",
+  "sourceAuditFile": "data/audit-500.json",
+  "mode": "full_batch",
+  "isDryRun": false,
+  "lockedTitle": "I tested 500+ AI & YC startups to see if AI agents can read their sites. Only 70% pass. (+ atlas & fix roadmap)",
+  "passRule": "Agent-Readiness Score >= 65 (Grade A or B)",
+  "counts": {
+    "catalogTotal": 540,
+    "auditedTotal": 540,
+    "passCount": 380,
+    "failCount": 160,
+    "passRatePct": 70.4
+  },
+  "scores": {
+    "avgScore": 70,
+    "medianScore": 77,
+    "gradeDistribution": {
+      "A": 267,
+      "B": 113,
+      "C": 40,
+      "D": 30,
+      "F": 90
+    }
+  },
+  "discoverability": {
+    "llmsTxtCount": 295,
+    "llmsTxtPct": 54.6,
+    "llmsFullTxtCount": 94,
+    "llmsFullTxtPct": 17.4,
+    "markdownNegotiatedCount": 159,
+    "markdownNegotiatedPct": 29.4
+  },
+  "retrievalComparison": {
+    "rawSuccessCount": 399,
+    "rawSuccessPct": 73.9,
+    "rawBlockedCount": 59,
+    "rawBlockedPct": 10.9,
+    "emptyJsShellCount": 18,
+    "emptyJsShellPct": 3.3,
+    "contextDevSuccessCount": 499,
+    "contextDevSuccessPct": 92.4,
+    "contextDevRecoveredCount": 106
+  },
+  "metadataAndBrandDna": {
+    "jsonLdCount": 303,
+    "jsonLdPct": 56.1,
+    "ogCompleteCount": 405,
+    "ogCompletePct": 75,
+    "canonicalCount": 378,
+    "canonicalPct": 70,
+    "brandDnaResolvedCount": 525,
+    "brandDnaResolvedPct": 97.2,
+    "logoResolvedCount": 523,
+    "logoResolvedPct": 96.9
+  },
+  "topFailureModes": [
+    {
+      "mode": "no-llms-full-txt",
+      "label": "Missing /llms-full.txt bundle",
+      "count": 446,
+      "pct": 82.6
+    },
+    {
+      "mode": "no-markdown-negotiation",
+      "label": "No Accept: text/markdown support",
+      "count": 381,
+      "pct": 70.6
+    },
+    {
+      "mode": "no-llms-txt",
+      "label": "Missing /llms.txt index",
+      "count": 245,
+      "pct": 45.4
+    },
+    {
+      "mode": "missing-json-ld",
+      "label": "Missing valid JSON-LD schema",
+      "count": 237,
+      "pct": 43.9
+    },
+    {
+      "mode": "missing-og-metadata",
+      "label": "Incomplete OpenGraph/canonical tags",
+      "count": 174,
+      "pct": 32.2
+    },
+    {
+      "mode": "weak-heading-structure",
+      "label": "Weak semantic heading hierarchy",
+      "count": 60,
+      "pct": 11.1
+    },
+    {
+      "mode": "cloudflare-or-bot-block",
+      "label": "Cloudflare or anti-bot block (403/429/503)",
+      "count": 59,
+      "pct": 10.9
+    },
+    {
+      "mode": "raw-http-timeout",
+      "label": "Raw HTTP fetch timed out or errored",
+      "count": 55,
+      "pct": 10.2
+    },
+    {
+      "mode": "empty-js-shell",
+      "label": "Empty JS/SPA shell trap",
+      "count": 18,
+      "pct": 3.3
+    },
+    {
+      "mode": "brand-dna-incomplete",
+      "label": "Incomplete Brand DNA tokens",
+      "count": 17,
+      "pct": 3.1
+    },
+    {
+      "mode": "robots-ai-blocked",
+      "label": "robots.txt blocks major AI crawlers",
+      "count": 17,
+      "pct": 3.1
+    }
+  ],
+  "categoryStats": [
+    {
+      "category": "Vector, Data & RAG",
+      "count": 69,
+      "avgScore": 80.5,
+      "llmsTxtPct": 81.2,
+      "rawFailPct": 11.6
+    },
+    {
+      "category": "Developer Tools & Cloud",
+      "count": 69,
+      "avgScore": 79.4,
+      "llmsTxtPct": 62.3,
+      "rawFailPct": 10.1
+    },
+    {
+      "category": "Voice, Video & Multimodal",
+      "count": 57,
+      "avgScore": 72.9,
+      "llmsTxtPct": 68.4,
+      "rawFailPct": 14
+    },
+    {
+      "category": "AI Coding & Agents",
+      "count": 78,
+      "avgScore": 69.4,
+      "llmsTxtPct": 55.1,
+      "rawFailPct": 14.1
+    },
+    {
+      "category": "Eval, Safety & Observability",
+      "count": 41,
+      "avgScore": 66.3,
+      "llmsTxtPct": 46.3,
+      "rawFailPct": 17.1
+    },
+    {
+      "category": "YC & Vertical AI Apps",
+      "count": 106,
+      "avgScore": 66,
+      "llmsTxtPct": 49.1,
+      "rawFailPct": 20.8
+    },
+    {
+      "category": "AI Infrastructure & Inference",
+      "count": 60,
+      "avgScore": 63.9,
+      "llmsTxtPct": 48.3,
+      "rawFailPct": 13.3
+    },
+    {
+      "category": "Foundation Models & Labs",
+      "count": 60,
+      "avgScore": 60.5,
+      "llmsTxtPct": 23.3,
+      "rawFailPct": 25
+    }
+  ],
+  "credits": {
+    "creditsConsumed": 5758,
+    "creditsPerDomain": 10.66,
+    "creditsRemaining": 93528,
+    "projected500Credits": 5330,
+    "projectedCatalogCredits": 5756,
+    "elapsedMs": 718760,
+    "estimated500DurationSec": 666,
+    "estimatedCatalogDurationSec": 719
+  },
+  "sampleDomains": [
+    {
+      "domain": "airbyte.com",
+      "name": "Airbyte",
+      "category": "Vector, Data & RAG",
+      "score": 100,
+      "grade": "A",
+      "llmsTxt": true,
+      "llmsFullTxt": true,
+      "rawStatus": 200,
+      "rawWords": 3608,
+      "contextDevWords": 1797,
+      "rawBlocked": false,
+      "isEmptyJsShell": false,
+      "contextDevRecovered": false,
+      "colors": [
+        "#695EDF",
+        "#000000",
+        "#FFFFFF"
+      ],
+      "failureModes": []
+    },
+    {
+      "domain": "mem0.ai",
+      "name": "Mem0",
+      "category": "Vector, Data & RAG",
+      "score": 100,
+      "grade": "A",
+      "llmsTxt": true,
+      "llmsFullTxt": true,
+      "rawStatus": 200,
+      "rawWords": 2038,
+      "contextDevWords": 1100,
+      "rawBlocked": false,
+      "isEmptyJsShell": false,
+      "contextDevRecovered": false,
+      "colors": [
+        "#207E4F",
+        "#C9B2F9",
+        "#645C84",
+        "#131215"
+      ],
+      "failureModes": []
+    },
+    {
+      "domain": "zep.ai",
+      "name": "Zep",
+      "category": "Vector, Data & RAG",
+      "score": 100,
+      "grade": "A",
+      "llmsTxt": true,
+      "llmsFullTxt": true,
+      "rawStatus": 200,
+      "rawWords": 1077,
+      "contextDevWords": 1265,
+      "rawBlocked": false,
+      "isEmptyJsShell": false,
+      "contextDevRecovered": false,
+      "colors": [
+        "#4424AC",
+        "#8837A0",
+        "#E5D4EA"
+      ],
+      "failureModes": []
+    },
+    {
+      "domain": "docsumo.com",
+      "name": "Docsumo",
+      "category": "Vector, Data & RAG",
+      "score": 51,
+      "grade": "C",
+      "llmsTxt": true,
+      "llmsFullTxt": false,
+      "rawStatus": 200,
+      "rawWords": 4296,
+      "contextDevWords": 4041,
+      "rawBlocked": true,
+      "isEmptyJsShell": false,
+      "contextDevRecovered": true,
+      "colors": [
+        "#4D61FC",
+        "#FAFAF7",
+        "#6C7482",
+        "#040404"
+      ],
+      "failureModes": [
+        "cloudflare-or-bot-block",
+        "no-llms-full-txt"
+      ]
+    },
+    {
+      "domain": "leonardo.ai",
+      "name": "Leonardo.AI",
+      "category": "Voice, Video & Multimodal",
+      "score": 40,
+      "grade": "D",
+      "llmsTxt": true,
+      "llmsFullTxt": false,
+      "rawStatus": 403,
+      "rawWords": 3,
+      "contextDevWords": 3740,
+      "rawBlocked": true,
+      "isEmptyJsShell": false,
+      "contextDevRecovered": true,
+      "colors": [
+        "#03E65B",
+        "#7C7C7C",
+        "#090909",
+        "#E0E0E0",
+        "#6AB3C6"
+      ],
+      "failureModes": [
+        "cloudflare-or-bot-block",
+        "no-llms-full-txt",
+        "missing-json-ld",
+        "missing-og-metadata",
+        "no-markdown-negotiation"
+      ]
+    },
+    {
+      "domain": "trae.ai",
+      "name": "Trae",
+      "category": "AI Coding & Agents",
+      "score": 57,
+      "grade": "C",
+      "llmsTxt": false,
+      "llmsFullTxt": false,
+      "rawStatus": 200,
+      "rawWords": 13,
+      "contextDevWords": 1753,
+      "rawBlocked": false,
+      "isEmptyJsShell": true,
+      "contextDevRecovered": true,
+      "colors": [
+        "#32F08C",
+        "#1C8454",
+        "#0C0F0E",
+        "#215E3C"
+      ],
+      "failureModes": [
+        "empty-js-shell",
+        "no-llms-txt",
+        "no-llms-full-txt",
+        "missing-json-ld",
+        "no-markdown-negotiation"
+      ]
+    },
+    {
+      "domain": "tempolabs.ai",
+      "name": "Tempo Labs",
+      "category": "AI Coding & Agents",
+      "score": 58,
+      "grade": "C",
+      "llmsTxt": false,
+      "llmsFullTxt": false,
+      "rawStatus": 200,
+      "rawWords": 4,
+      "contextDevWords": 1089,
+      "rawBlocked": false,
+      "isEmptyJsShell": true,
+      "contextDevRecovered": true,
+      "colors": [
+        "#848484",
+        "#111111",
+        "#CFCFCF",
+        "#B3B3B3"
+      ],
+      "failureModes": [
+        "empty-js-shell",
+        "no-llms-txt",
+        "no-llms-full-txt",
+        "no-markdown-negotiation"
+      ]
+    },
+    {
+      "domain": "inflection.ai",
+      "name": "Inflection AI",
+      "category": "Foundation Models & Labs",
+      "score": 78,
+      "grade": "B",
+      "llmsTxt": false,
+      "llmsFullTxt": false,
+      "rawStatus": 200,
+      "rawWords": 483,
+      "contextDevWords": 514,
+      "rawBlocked": false,
+      "isEmptyJsShell": false,
+      "contextDevRecovered": false,
+      "colors": [
+        "#999999",
+        "#FBF3EB",
+        "#7C7474",
+        "#181717"
+      ],
+      "failureModes": [
+        "no-llms-txt",
+        "no-llms-full-txt"
+      ]
+    },
+    {
+      "domain": "reka.ai",
+      "name": "Reka AI",
+      "category": "Foundation Models & Labs",
+      "score": 77,
+      "grade": "B",
+      "llmsTxt": false,
+      "llmsFullTxt": false,
+      "rawStatus": 200,
+      "rawWords": 606,
+      "contextDevWords": 763,
+      "rawBlocked": false,
+      "isEmptyJsShell": false,
+      "contextDevRecovered": false,
+      "colors": [
+        "#93948F",
+        "#2D2D2D",
+        "#F2F0EC"
+      ],
+      "failureModes": [
+        "no-llms-txt",
+        "no-llms-full-txt",
+        "no-markdown-negotiation"
+      ]
+    },
+    {
+      "domain": "windsurf.com",
+      "name": "Windsurf",
+      "category": "AI Coding & Agents",
+      "score": 77,
+      "grade": "B",
+      "llmsTxt": false,
+      "llmsFullTxt": false,
+      "rawStatus": 200,
+      "rawWords": 1897,
+      "contextDevWords": 1900,
+      "rawBlocked": false,
+      "isEmptyJsShell": false,
+      "contextDevRecovered": false,
+      "colors": [
+        "#317CFF",
+        "#040404",
+        "#848488",
+        "#D0D0D1"
+      ],
+      "failureModes": [
+        "no-llms-txt",
+        "no-llms-full-txt"
+      ]
+    },
+    {
+      "domain": "bland.ai",
+      "name": "Bland AI",
+      "category": "Voice, Video & Multimodal",
+      "score": 100,
+      "grade": "A",
+      "llmsTxt": true,
+      "llmsFullTxt": true,
+      "rawStatus": 200,
+      "rawWords": 2385,
+      "contextDevWords": 2412,
+      "rawBlocked": false,
+      "isEmptyJsShell": false,
+      "contextDevRecovered": false,
+      "colors": [
+        "#6C2A2D",
+        "#FFFDF5",
+        "#CB051C",
+        "#E47C84",
+        "#141414"
+      ],
+      "failureModes": []
+    },
+    {
+      "domain": "fireflies.ai",
+      "name": "Fireflies.ai",
+      "category": "Voice, Video & Multimodal",
+      "score": 100,
+      "grade": "A",
+      "llmsTxt": true,
+      "llmsFullTxt": true,
+      "rawStatus": 200,
+      "rawWords": 1463,
+      "contextDevWords": 1618,
+      "rawBlocked": false,
+      "isEmptyJsShell": false,
+      "contextDevRecovered": false,
+      "colors": [
+        "#7A5AF8",
+        "#C63E90",
+        "#D494CC",
+        "#040404"
+      ],
+      "failureModes": []
+    }
+  ]
+}

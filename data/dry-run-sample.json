@@ -1,0 +1,722 @@
+{
+  "schemaVersion": "ai-500-atlas.v1",
+  "generatedAt": "2026-12-11T07:40:05.500Z",
+  "mode": "dry-run-sample",
+  "budgetGuard": {
+    "maxCredits": 60,
+    "spentThisRun": 55,
+    "stoppedForBudget": false
+  },
+  "summary": {
+    "auditedCount": 5,
+    "catalogCount": 5,
+    "avgScore": 74.2,
+    "medianScore": 88,
+    "llmsTxtCount": 3,
+    "llmsTxtPct": 60,
+    "llmsFullTxtCount": 1,
+    "llmsFullTxtPct": 20,
+    "rawBlockedCount": 1,
+    "rawBlockedPct": 20,
+    "emptyJsShellCount": 0,
+    "emptyJsShellPct": 0,
+    "rawFailedCount": 1,
+    "rawFailedPct": 20,
+    "contextDevRecoveredCount": 1,
+    "markdownNegotiatedCount": 2,
+    "brandDnaResolvedCount": 5,
+    "creditsConsumed": 55,
+    "creditsPerDomain": 11,
+    "projected500Credits": 5500,
+    "projectedCatalogCredits": 55,
+    "elapsedMs": 4242,
+    "estimated500DurationSec": 424,
+    "gradeDistribution": {
+      "A": 3,
+      "B": 1,
+      "C": 0,
+      "D": 0,
+      "F": 1
+    },
+    "failureModeCounts": {
+      "no-llms-txt": 2,
+      "no-llms-full-txt": 4,
+      "empty-js-shell": 0,
+      "cloudflare-or-bot-block": 1,
+      "robots-ai-blocked": 0,
+      "missing-json-ld": 2,
+      "missing-og-metadata": 1,
+      "weak-heading-structure": 0,
+      "no-markdown-negotiation": 3,
+      "brand-dna-incomplete": 0,
+      "raw-http-timeout": 0
+    },
+    "categoryStats": [
+      {
+        "category": "Vector, Data & RAG",
+        "count": 1,
+        "avgScore": 97,
+        "llmsTxtPct": 100,
+        "rawFailPct": 0
+      },
+      {
+        "category": "AI Coding & Agents",
+        "count": 1,
+        "avgScore": 89,
+        "llmsTxtPct": 100,
+        "rawFailPct": 0
+      },
+      {
+        "category": "Developer Tools & Cloud",
+        "count": 1,
+        "avgScore": 88,
+        "llmsTxtPct": 100,
+        "rawFailPct": 0
+      },
+      {
+        "category": "Foundation Models & Labs",
+        "count": 2,
+        "avgScore": 48.5,
+        "llmsTxtPct": 0,
+        "rawFailPct": 50
+      }
+    ]
+  },
+  "results": [
+    {
+      "domain": "anthropic.com",
+      "name": "Anthropic",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship",
+      "auditedAt": "2026-12-11T07:40:01.265Z",
+      "raw": {
+        "httpStatus": 200,
+        "latencyMs": 982,
+        "htmlBytes": 180088,
+        "visibleWords": 321,
+        "visibleChars": 2000,
+        "headingCount": 21,
+        "isBotBlocked": false,
+        "isEmptyJsShell": false,
+        "timedOut": false,
+        "error": null,
+        "markdownNegotiated": false,
+        "validJsonLdCount": 1,
+        "hasOgTitle": true,
+        "hasOgDescription": true,
+        "hasOgImage": true,
+        "hasCanonical": true,
+        "llmsTxt": {
+          "present": false,
+          "status": 404,
+          "bytes": 84338,
+          "lineCount": 0,
+          "linkCount": 0,
+          "headingCount": 0,
+          "quality": "missing",
+          "error": "Returned HTML fallback instead of plain text/markdown"
+        },
+        "llmsFullTxt": {
+          "present": false,
+          "status": 404,
+          "bytes": 84348,
+          "lineCount": 0,
+          "linkCount": 0,
+          "headingCount": 0,
+          "quality": "missing",
+          "error": "Returned HTML fallback instead of plain text/markdown"
+        },
+        "robotsTxt": {
+          "present": true,
+          "status": 200,
+          "blockedCrawlers": [],
+          "allowedCrawlers": [],
+          "blocksAllAi": false
+        }
+      },
+      "contextDev": {
+        "scrapeOk": true,
+        "scrapeError": null,
+        "scrapeLatencyMs": 658,
+        "brandOk": true,
+        "brandError": null,
+        "brandLatencyMs": 502,
+        "creditsConsumed": 11,
+        "creditsRemaining": 99308,
+        "scrapeMetrics": {
+          "markdownChars": 3955,
+          "htmlChars": 195376,
+          "words": 362,
+          "headingCount": 17,
+          "sampleHeadings": [
+            "AI research and products that put safety at the frontier. AI will have a vast impact on the world. A",
+            "Claude Fable 5.2 and Mythos 5.2",
+            "[Introducing Fable 5.2 and Mythos 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)",
+            "[Introducing Claude Opus 5.5](https://www.anthropic.com/claude-opus-5-5)",
+            "[Introducing Claude Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5)",
+            "Learn more"
+          ],
+          "compressionRatio": 0.0202,
+          "hasPricingSignal": false,
+          "hasDocsSignal": false,
+          "detectedFonts": [],
+          "excerpt": "[Skip to main content](https://www.anthropic.com/#main-content) [News](https://www.anthropic.com/news)ResearchPolicyCommitments [Anthropic](https://www.anthropic.com/) Company Try Claude [Search](https://www.anthropic.com/search) # AI research and products that put safety at the frontier. AI will have a vast impa"
+        },
+        "brandDna": {
+          "resolved": true,
+          "brandName": "Anthropic",
+          "tagline": "AI research and products that put safety at the frontier.",
+          "colors": [
+            "#E8E6DC",
+            "#141413",
+            "#7C7C7B"
+          ],
+          "fonts": [],
+          "hasLogo": true,
+          "logoUrl": "https://media.brand.dev/9436e8e4-8ffc-40e7-ae4f-627db79a6026.svg"
+        }
+      },
+      "evaluation": {
+        "score": 72,
+        "grade": "B",
+        "breakdown": {
+          "rawAccess": 25,
+          "jsResilience": 20,
+          "llmsDiscoverability": 0,
+          "semanticReadability": 10,
+          "structuredMetadata": 10,
+          "brandDnaCompleteness": 7
+        },
+        "failureModes": [
+          "no-llms-txt",
+          "no-llms-full-txt",
+          "no-markdown-negotiation"
+        ],
+        "fixes": [
+          {
+            "mode": "no-llms-txt",
+            "action": "Publish a concise /llms.txt (1-4 KB) with H1 product summary, canonical docs, pricing, and API links."
+          },
+          {
+            "mode": "no-llms-full-txt",
+            "action": "Serve /llms-full.txt concatenating core architecture, SDK quickstarts, and pricing in clean Markdown."
+          },
+          {
+            "mode": "no-markdown-negotiation",
+            "action": "Return Content-Type: text/markdown when requests include Accept: text/markdown."
+          }
+        ],
+        "contextDevRecovered": false,
+        "wordDelta": 41
+      }
+    },
+    {
+      "domain": "perplexity.ai",
+      "name": "Perplexity",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship",
+      "auditedAt": "2026-12-11T07:40:01.276Z",
+      "raw": {
+        "httpStatus": 403,
+        "latencyMs": 433,
+        "htmlBytes": 5501,
+        "visibleWords": 3,
+        "visibleChars": 16,
+        "headingCount": 0,
+        "isBotBlocked": true,
+        "isEmptyJsShell": false,
+        "timedOut": false,
+        "error": null,
+        "markdownNegotiated": false,
+        "validJsonLdCount": 0,
+        "hasOgTitle": false,
+        "hasOgDescription": false,
+        "hasOgImage": false,
+        "hasCanonical": false,
+        "llmsTxt": {
+          "present": false,
+          "status": 403,
+          "bytes": 5525,
+          "lineCount": 0,
+          "linkCount": 0,
+          "headingCount": 0,
+          "quality": "missing",
+          "error": "Returned HTML fallback instead of plain text/markdown"
+        },
+        "llmsFullTxt": {
+          "present": false,
+          "status": 403,
+          "bytes": 5545,
+          "lineCount": 0,
+          "linkCount": 0,
+          "headingCount": 0,
+          "quality": "missing",
+          "error": "Returned HTML fallback instead of plain text/markdown"
+        },
+        "robotsTxt": {
+          "present": true,
+          "status": 200,
+          "blockedCrawlers": [],
+          "allowedCrawlers": [],
+          "blocksAllAi": false
+        }
+      },
+      "contextDev": {
+        "scrapeOk": true,
+        "scrapeError": null,
+        "scrapeLatencyMs": 640,
+        "brandOk": true,
+        "brandError": null,
+        "brandLatencyMs": 523,
+        "creditsConsumed": 11,
+        "creditsRemaining": 99308,
+        "scrapeMetrics": {
+          "markdownChars": 1613,
+          "htmlChars": 409171,
+          "words": 199,
+          "headingCount": 5,
+          "sampleHeadings": [
+            "Teammates",
+            "Projects",
+            "Sessions",
+            "What do you want to know?What should we work on?What do you want to know?",
+            "Cookie Policy"
+          ],
+          "compressionRatio": 0.0039,
+          "hasPricingSignal": true,
+          "hasDocsSignal": false,
+          "detectedFonts": [
+            "theme(fontFamily.sans)] text-[26px] font-[400] text-primary dark:font-[350] tracking-[-0.005em] dark:tracking-normal"
+          ],
+          "excerpt": "[Perplexity](https://www.perplexity.ai/) [New sessionCtrl+I](https://www.perplexity.ai/) [Automations](https://www.perplexity.ai/automations) [Artifacts](https://www.perplexity.ai/artifacts) [Plugins](https://www.perplexity.ai/plugins) More ## Teammates No teammates to show Create your first teammate Persisten"
+        },
+        "brandDna": {
+          "resolved": true,
+          "brandName": "Perplexity",
+          "tagline": "Where knowledge begins.",
+          "colors": [
+            "#016A71",
+            "#FCFCF9",
+            "#7C7C78",
+            "#070707",
+            "#D6D6D6"
+          ],
+          "fonts": [
+            "theme(fontFamily.sans)] text-[26px] font-[400] text-primary dark:font-[350] tracking-[-0.005em] dark:tracking-normal"
+          ],
+          "hasLogo": true,
+          "logoUrl": "https://media.brand.dev/a6de1c76-a992-4c46-95ce-ace9f57d5eb4.svg"
+        }
+      },
+      "evaluation": {
+        "score": 25,
+        "grade": "F",
+        "breakdown": {
+          "rawAccess": 0,
+          "jsResilience": 4,
+          "llmsDiscoverability": 0,
+          "semanticReadability": 9,
+          "structuredMetadata": 2,
+          "brandDnaCompleteness": 10
+        },
+        "failureModes": [
+          "cloudflare-or-bot-block",
+          "no-llms-txt",
+          "no-llms-full-txt",
+          "missing-json-ld",
+          "missing-og-metadata",
+          "no-markdown-negotiation"
+        ],
+        "fixes": [
+          {
+            "mode": "cloudflare-or-bot-block",
+            "action": "Allowlist verified AI retrieval agents and avoid blanket WAF challenge pages on public /docs, /pricing, and /llms.txt."
+          },
+          {
+            "mode": "no-llms-txt",
+            "action": "Publish a concise /llms.txt (1-4 KB) with H1 product summary, canonical docs, pricing, and API links."
+          },
+          {
+            "mode": "no-llms-full-txt",
+            "action": "Serve /llms-full.txt concatenating core architecture, SDK quickstarts, and pricing in clean Markdown."
+          },
+          {
+            "mode": "missing-json-ld",
+            "action": "Embed valid application/ld+json (Organization + SoftwareApplication) on the root landing page."
+          },
+          {
+            "mode": "missing-og-metadata",
+            "action": "Add og:title, og:description, og:image, and <link rel=\"canonical\"> in static <head>."
+          }
+        ],
+        "contextDevRecovered": true,
+        "wordDelta": 196
+      }
+    },
+    {
+      "domain": "cursor.com",
+      "name": "Cursor",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship",
+      "auditedAt": "2026-12-11T07:40:02.511Z",
+      "raw": {
+        "httpStatus": 200,
+        "latencyMs": 1034,
+        "htmlBytes": 252540,
+        "visibleWords": 748,
+        "visibleChars": 4339,
+        "headingCount": 21,
+        "isBotBlocked": false,
+        "isEmptyJsShell": false,
+        "timedOut": false,
+        "error": null,
+        "markdownNegotiated": false,
+        "validJsonLdCount": 2,
+        "hasOgTitle": true,
+        "hasOgDescription": true,
+        "hasOgImage": true,
+        "hasCanonical": true,
+        "llmsTxt": {
+          "present": true,
+          "status": 200,
+          "bytes": 70581,
+          "lineCount": 620,
+          "linkCount": 1197,
+          "headingCount": 20,
+          "quality": "well-structured",
+          "error": null
+        },
+        "llmsFullTxt": {
+          "present": false,
+          "status": 200,
+          "bytes": 179741,
+          "lineCount": 0,
+          "linkCount": 0,
+          "headingCount": 0,
+          "quality": "missing",
+          "error": "Returned HTML fallback instead of plain text/markdown"
+        },
+        "robotsTxt": {
+          "present": true,
+          "status": 200,
+          "blockedCrawlers": [],
+          "allowedCrawlers": [],
+          "blocksAllAi": false
+        }
+      },
+      "contextDev": {
+        "scrapeOk": true,
+        "scrapeError": null,
+        "scrapeLatencyMs": 523,
+        "brandOk": true,
+        "brandError": null,
+        "brandLatencyMs": 333,
+        "creditsConsumed": 11,
+        "creditsRemaining": 99297,
+        "scrapeMetrics": {
+          "markdownChars": 7685,
+          "htmlChars": 252450,
+          "words": 818,
+          "headingCount": 20,
+          "sampleHeadings": [
+            "Grok Build",
+            "Cursor is your coding agent for building ambitious software.",
+            "Trusted every day by teams that build world-class software",
+            "Works autonomously, runs in parallel",
+            "In every tool, at every step",
+            "Hand work to AI teammates"
+          ],
+          "compressionRatio": 0.0304,
+          "hasPricingSignal": true,
+          "hasDocsSignal": true,
+          "detectedFonts": [],
+          "excerpt": "[Skip to content](https://cursor.com/#main) [Cursor](https://cursor.com/home) - [Models](https://cursor.com/grok)↓ - [Grok](https://cursor.com/grok) - [Evals](https://cursor.com/evals) - [Product](https://cursor.com/product)↓ - [Agents](https://cursor.com/product) - [Cloud](https://cursor.com/cloud) - [Grok B"
+        },
+        "brandDna": {
+          "resolved": true,
+          "brandName": "Cursor",
+          "tagline": "Coding agent for building ambitious software",
+          "colors": [
+            "#F54E00",
+            "#000000",
+            "#F7F7F4",
+            "#7C7C7C",
+            "#272720"
+          ],
+          "fonts": [],
+          "hasLogo": true,
+          "logoUrl": "https://media.brand.dev/cdb5e141-2457-4502-861b-571da4314022.svg"
+        }
+      },
+      "evaluation": {
+        "score": 89,
+        "grade": "A",
+        "breakdown": {
+          "rawAccess": 25,
+          "jsResilience": 20,
+          "llmsDiscoverability": 15,
+          "semanticReadability": 12,
+          "structuredMetadata": 10,
+          "brandDnaCompleteness": 7
+        },
+        "failureModes": [
+          "no-llms-full-txt",
+          "no-markdown-negotiation"
+        ],
+        "fixes": [
+          {
+            "mode": "no-llms-full-txt",
+            "action": "Serve /llms-full.txt concatenating core architecture, SDK quickstarts, and pricing in clean Markdown."
+          },
+          {
+            "mode": "no-markdown-negotiation",
+            "action": "Return Content-Type: text/markdown when requests include Accept: text/markdown."
+          }
+        ],
+        "contextDevRecovered": false,
+        "wordDelta": 70
+      }
+    },
+    {
+      "domain": "linear.app",
+      "name": "Linear",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools",
+      "auditedAt": "2026-12-11T07:40:03.801Z",
+      "raw": {
+        "httpStatus": 200,
+        "latencyMs": 1629,
+        "htmlBytes": 775860,
+        "visibleWords": 740,
+        "visibleChars": 4724,
+        "headingCount": 18,
+        "isBotBlocked": false,
+        "isEmptyJsShell": false,
+        "timedOut": false,
+        "error": null,
+        "markdownNegotiated": true,
+        "validJsonLdCount": 0,
+        "hasOgTitle": true,
+        "hasOgDescription": true,
+        "hasOgImage": true,
+        "hasCanonical": true,
+        "llmsTxt": {
+          "present": true,
+          "status": 200,
+          "bytes": 18250,
+          "lineCount": 213,
+          "linkCount": 375,
+          "headingCount": 22,
+          "quality": "well-structured",
+          "error": null
+        },
+        "llmsFullTxt": {
+          "present": false,
+          "status": 200,
+          "bytes": 41902,
+          "lineCount": 0,
+          "linkCount": 0,
+          "headingCount": 0,
+          "quality": "missing",
+          "error": "Returned HTML fallback instead of plain text/markdown"
+        },
+        "robotsTxt": {
+          "present": true,
+          "status": 200,
+          "blockedCrawlers": [],
+          "allowedCrawlers": [],
+          "blocksAllAi": false
+        }
+      },
+      "contextDev": {
+        "scrapeOk": true,
+        "scrapeError": null,
+        "scrapeLatencyMs": 814,
+        "brandOk": true,
+        "brandError": null,
+        "brandLatencyMs": 661,
+        "creditsConsumed": 11,
+        "creditsRemaining": 99275,
+        "scrapeMetrics": {
+          "markdownChars": 7619,
+          "htmlChars": 775792,
+          "words": 780,
+          "headingCount": 18,
+          "sampleHeadings": [
+            "Where your teams plan,",
+            "Trip summary",
+            "Direction",
+            "Build on a shared foundation.",
+            "The best place to build with AI.",
+            "Review more than just code."
+          ],
+          "compressionRatio": 0.0098,
+          "hasPricingSignal": true,
+          "hasDocsSignal": true,
+          "detectedFonts": [],
+          "excerpt": "[Skip to content →](https://linear.app/#skip-nav) [Introducing the new LinearThe new LinearThe place where your team builds.See announcementLearn more→](https://linear.app/releases/2026) - [Navigate to home](https://linear.app/homepage) - - Product - Resources - [Customers](https://linear.app/customers) - [Pricin"
+        },
+        "brandDna": {
+          "resolved": true,
+          "brandName": "Linear",
+          "tagline": "The place where your team builds.",
+          "colors": [
+            "#7170FF",
+            "#000000",
+            "#7C7C7C",
+            "#C6C6C6",
+            "#202022"
+          ],
+          "fonts": [],
+          "hasLogo": true,
+          "logoUrl": "https://media.brand.dev/f1ad5f22-affa-4d9d-9ac1-3aa374e4d631.svg"
+        }
+      },
+      "evaluation": {
+        "score": 88,
+        "grade": "A",
+        "breakdown": {
+          "rawAccess": 25,
+          "jsResilience": 20,
+          "llmsDiscoverability": 15,
+          "semanticReadability": 15,
+          "structuredMetadata": 6,
+          "brandDnaCompleteness": 7
+        },
+        "failureModes": [
+          "no-llms-full-txt",
+          "missing-json-ld"
+        ],
+        "fixes": [
+          {
+            "mode": "no-llms-full-txt",
+            "action": "Serve /llms-full.txt concatenating core architecture, SDK quickstarts, and pricing in clean Markdown."
+          },
+          {
+            "mode": "missing-json-ld",
+            "action": "Embed valid application/ld+json (Organization + SoftwareApplication) on the root landing page."
+          }
+        ],
+        "contextDevRecovered": false,
+        "wordDelta": 40
+      }
+    },
+    {
+      "domain": "supabase.com",
+      "name": "Supabase",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra",
+      "auditedAt": "2026-12-11T07:40:02.975Z",
+      "raw": {
+        "httpStatus": 200,
+        "latencyMs": 2477,
+        "htmlBytes": 1349533,
+        "visibleWords": 1453,
+        "visibleChars": 9157,
+        "headingCount": 16,
+        "isBotBlocked": false,
+        "isEmptyJsShell": false,
+        "timedOut": false,
+        "error": null,
+        "markdownNegotiated": true,
+        "validJsonLdCount": 4,
+        "hasOgTitle": true,
+        "hasOgDescription": true,
+        "hasOgImage": true,
+        "hasCanonical": true,
+        "llmsTxt": {
+          "present": true,
+          "status": 200,
+          "bytes": 67667,
+          "lineCount": 714,
+          "linkCount": 1416,
+          "headingCount": 5,
+          "quality": "well-structured",
+          "error": null
+        },
+        "llmsFullTxt": {
+          "present": true,
+          "status": 200,
+          "bytes": 2097152,
+          "lineCount": 36662,
+          "linkCount": 6677,
+          "headingCount": 2061,
+          "quality": "well-structured",
+          "error": null
+        },
+        "robotsTxt": {
+          "present": true,
+          "status": 200,
+          "blockedCrawlers": [],
+          "allowedCrawlers": [],
+          "blocksAllAi": false
+        }
+      },
+      "contextDev": {
+        "scrapeOk": true,
+        "scrapeError": null,
+        "scrapeLatencyMs": 508,
+        "brandOk": true,
+        "brandError": null,
+        "brandLatencyMs": 505,
+        "creditsConsumed": 11,
+        "creditsRemaining": 99275,
+        "scrapeMetrics": {
+          "markdownChars": 5210,
+          "htmlChars": 5211,
+          "words": 595,
+          "headingCount": 11,
+          "sampleHeadings": [
+            "Supabase",
+            "Use it as just a Postgres database",
+            "Products",
+            "Data APIs",
+            "Key Differentiators",
+            "Setup for agents"
+          ],
+          "compressionRatio": 0.9998,
+          "hasPricingSignal": true,
+          "hasDocsSignal": true,
+          "detectedFonts": [],
+          "excerpt": "# Supabase > Build in a weekend. Scale to millions. Supabase is the Postgres development platform: an open source backend for building web and mobile applications, with a suite of integrated tools that work together out of the box. Reading this as an agent? This page describes Supabase as it works today. Where it di"
+        },
+        "brandDna": {
+          "resolved": true,
+          "brandName": "Supabase",
+          "tagline": "Build in a weekend. Scale to millions.",
+          "colors": [
+            "#0E7E4E",
+            "#1C1C1C",
+            "#4D4D4D",
+            "#37BD81",
+            "#040404"
+          ],
+          "fonts": [],
+          "hasLogo": true,
+          "logoUrl": "https://media.brand.dev/8b18d4b2-35e0-4422-8796-94e2f664e384.svg"
+        }
+      },
+      "evaluation": {
+        "score": 97,
+        "grade": "A",
+        "breakdown": {
+          "rawAccess": 25,
+          "jsResilience": 20,
+          "llmsDiscoverability": 20,
+          "semanticReadability": 15,
+          "structuredMetadata": 10,
+          "brandDnaCompleteness": 7
+        },
+        "failureModes": [],
+        "fixes": [],
+        "contextDevRecovered": false,
+        "wordDelta": -858
+      }
+    }
+  ]
+}

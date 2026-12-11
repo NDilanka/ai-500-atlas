@@ -1,0 +1,3787 @@
+{
+  "schemaVersion": "ai-500-domains.v1",
+  "generatedAt": "2026-12-11T07:40:01.038Z",
+  "count": 540,
+  "companies": [
+    {
+      "domain": "openai.com",
+      "name": "OpenAI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "anthropic.com",
+      "name": "Anthropic",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "deepmind.google",
+      "name": "Google DeepMind",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "x.ai",
+      "name": "xAI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "mistral.ai",
+      "name": "Mistral AI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "cohere.com",
+      "name": "Cohere",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "ai21.com",
+      "name": "AI21 Labs",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "meta.ai",
+      "name": "Meta AI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "deepseek.com",
+      "name": "DeepSeek",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "qwenlm.github.io",
+      "name": "Qwen",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "inflection.ai",
+      "name": "Inflection AI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "adept.ai",
+      "name": "Adept",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "character.ai",
+      "name": "Character.AI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "perplexity.ai",
+      "name": "Perplexity",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "you.com",
+      "name": "You.com",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "aleph-alpha.com",
+      "name": "Aleph Alpha",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "writer.com",
+      "name": "Writer",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "poolside.ai",
+      "name": "Poolside",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "magic.dev",
+      "name": "Magic",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "safe.ai",
+      "name": "Center for AI Safety",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "ssi.inc",
+      "name": "Safe Superintelligence",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "thinkingmachines.ai",
+      "name": "Thinking Machines Lab",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "liquid.ai",
+      "name": "Liquid AI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "sakana.ai",
+      "name": "Sakana AI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "hcompany.ai",
+      "name": "H Company",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "imbue.com",
+      "name": "Imbue",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "essential.ai",
+      "name": "Essential AI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "reka.ai",
+      "name": "Reka AI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "nousresearch.com",
+      "name": "Nous Research",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "allenai.org",
+      "name": "Allen Institute for AI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "eleuther.ai",
+      "name": "EleutherAI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "laion.ai",
+      "name": "LAION",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "huggingface.co",
+      "name": "Hugging Face",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "stability.ai",
+      "name": "Stability AI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "midjourney.com",
+      "name": "Midjourney",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "blackforestlabs.ai",
+      "name": "Black Forest Labs",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "ideogram.ai",
+      "name": "Ideogram",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "recraft.ai",
+      "name": "Recraft",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "kyutai.org",
+      "name": "Kyutai",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "zhipuai.cn",
+      "name": "Zhipu AI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "moonshot.cn",
+      "name": "Moonshot AI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "01.ai",
+      "name": "01.AI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "minimax.io",
+      "name": "MiniMax",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "stepfun.com",
+      "name": "StepFun",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "baichuan-ai.com",
+      "name": "Baichuan",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "upstage.ai",
+      "name": "Upstage",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "sarvam.ai",
+      "name": "Sarvam AI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "krutrim.com",
+      "name": "Krutrim",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "phind.com",
+      "name": "Phind",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "genspark.ai",
+      "name": "Genspark",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "manus.im",
+      "name": "Manus",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "reflection.ai",
+      "name": "Reflection AI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "periodic.com",
+      "name": "Periodic Labs",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "physicalintelligence.company",
+      "name": "Physical Intelligence",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "figure.ai",
+      "name": "Figure AI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "covariant.ai",
+      "name": "Covariant",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "skild.ai",
+      "name": "Skild AI",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "worldlabs.ai",
+      "name": "World Labs",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "odyssey.systems",
+      "name": "Odyssey",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "evolutionaryscale.ai",
+      "name": "EvolutionaryScale",
+      "category": "Foundation Models & Labs",
+      "segment": "AI Labs",
+      "tier": "flagship"
+    },
+    {
+      "domain": "cursor.com",
+      "name": "Cursor",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "windsurf.com",
+      "name": "Windsurf",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "codeium.com",
+      "name": "Codeium",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "replit.com",
+      "name": "Replit",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "stackblitz.com",
+      "name": "StackBlitz",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "bolt.new",
+      "name": "Bolt.new",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "lovable.dev",
+      "name": "Lovable",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "v0.dev",
+      "name": "v0",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "devin.ai",
+      "name": "Devin",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "cognition.ai",
+      "name": "Cognition",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "factory.ai",
+      "name": "Factory",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "sourcegraph.com",
+      "name": "Sourcegraph",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "tabnine.com",
+      "name": "Tabnine",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "continue.dev",
+      "name": "Continue",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "aider.chat",
+      "name": "Aider",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "cline.bot",
+      "name": "Cline",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "roocode.com",
+      "name": "Roo Code",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "kilocode.ai",
+      "name": "Kilo Code",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "augmentcode.com",
+      "name": "Augment Code",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "supermaven.com",
+      "name": "Supermaven",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "zed.dev",
+      "name": "Zed",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "warp.dev",
+      "name": "Warp",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "graphite.dev",
+      "name": "Graphite",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "coderabbit.ai",
+      "name": "CodeRabbit",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "greptile.com",
+      "name": "Greptile",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "ellipsis.dev",
+      "name": "Ellipsis",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "qodo.ai",
+      "name": "Qodo",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "sourcery.ai",
+      "name": "Sourcery",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "sweep.dev",
+      "name": "Sweep",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "mentat.ai",
+      "name": "Mentat",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "openhands.dev",
+      "name": "OpenHands",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "all-hands.dev",
+      "name": "All Hands AI",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "plandex.ai",
+      "name": "Plandex",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "ampcode.com",
+      "name": "Amp",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "trae.ai",
+      "name": "Trae",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "voideditor.com",
+      "name": "Void",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "pearai.app",
+      "name": "PearAI",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "melty.sh",
+      "name": "Melty",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "marblism.com",
+      "name": "Marblism",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "create.xyz",
+      "name": "Create",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "databutton.com",
+      "name": "Databutton",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "same.new",
+      "name": "Same",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "tempolabs.ai",
+      "name": "Tempo Labs",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "magicpatterns.com",
+      "name": "Magic Patterns",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "animaapp.com",
+      "name": "Anima",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "locofy.ai",
+      "name": "Locofy",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "builder.io",
+      "name": "Builder.io",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "retool.com",
+      "name": "Retool",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "n8n.io",
+      "name": "n8n",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "relevanceai.com",
+      "name": "Relevance AI",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "crewai.com",
+      "name": "CrewAI",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "langchain.com",
+      "name": "LangChain",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "llamaindex.ai",
+      "name": "LlamaIndex",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "mastra.ai",
+      "name": "Mastra",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "pydantic.dev",
+      "name": "Pydantic",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "trigger.dev",
+      "name": "Trigger.dev",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "inngest.com",
+      "name": "Inngest",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "temporal.io",
+      "name": "Temporal",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "composio.dev",
+      "name": "Composio",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "arcade.dev",
+      "name": "Arcade",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "smithery.ai",
+      "name": "Smithery",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "glama.ai",
+      "name": "Glama",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "mcp.run",
+      "name": "mcp.run",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "browser-use.com",
+      "name": "Browser Use",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "stagehand.dev",
+      "name": "Stagehand",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "browserbase.com",
+      "name": "Browserbase",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "steel.dev",
+      "name": "Steel",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "anchorbrowser.io",
+      "name": "Anchor Browser",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "skyvern.com",
+      "name": "Skyvern",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "multion.ai",
+      "name": "MultiOn",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "induced.ai",
+      "name": "Induced AI",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "lindy.ai",
+      "name": "Lindy",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "relay.app",
+      "name": "Relay.app",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "gumloop.com",
+      "name": "Gumloop",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "wordware.ai",
+      "name": "Wordware",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "dify.ai",
+      "name": "Dify",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "flowiseai.com",
+      "name": "Flowise",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "rivet.ironcladapp.com",
+      "name": "Rivet",
+      "category": "AI Coding & Agents",
+      "segment": "Coding & Agentic",
+      "tier": "flagship"
+    },
+    {
+      "domain": "together.ai",
+      "name": "Together AI",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "fireworks.ai",
+      "name": "Fireworks AI",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "groq.com",
+      "name": "Groq",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "cerebras.ai",
+      "name": "Cerebras",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "sambanova.ai",
+      "name": "SambaNova",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "baseten.co",
+      "name": "Baseten",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "modal.com",
+      "name": "Modal",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "replicate.com",
+      "name": "Replicate",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "fal.ai",
+      "name": "fal.ai",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "runpod.io",
+      "name": "RunPod",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "lambda.ai",
+      "name": "Lambda",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "coreweave.com",
+      "name": "CoreWeave",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "nebius.com",
+      "name": "Nebius",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "crusoe.ai",
+      "name": "Crusoe",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "vast.ai",
+      "name": "Vast.ai",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "tensordock.com",
+      "name": "TensorDock",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "fluidstack.io",
+      "name": "Fluidstack",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "hyperbolic.xyz",
+      "name": "Hyperbolic",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "lepton.ai",
+      "name": "Lepton AI",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "anyscale.com",
+      "name": "Anyscale",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "ray.io",
+      "name": "Ray",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "vllm.ai",
+      "name": "vLLM",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "sglang.io",
+      "name": "SGLang",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "bentoml.com",
+      "name": "BentoML",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "modular.com",
+      "name": "Modular",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "lightning.ai",
+      "name": "Lightning AI",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "weightsandbiases.com",
+      "name": "Weights & Biases",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "wandb.ai",
+      "name": "W&B",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "comet.com",
+      "name": "Comet",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "neptune.ai",
+      "name": "Neptune",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "determined.ai",
+      "name": "Determined AI",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "predibase.com",
+      "name": "Predibase",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "openpipe.ai",
+      "name": "OpenPipe",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "unsloth.ai",
+      "name": "Unsloth",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "axolotl.ai",
+      "name": "Axolotl",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "tinker.ai",
+      "name": "Tinker",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "primeintellect.ai",
+      "name": "Prime Intellect",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "tensorzero.com",
+      "name": "TensorZero",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "openrouter.ai",
+      "name": "OpenRouter",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "portkey.ai",
+      "name": "Portkey",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "helicone.ai",
+      "name": "Helicone",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "litellm.ai",
+      "name": "LiteLLM",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "martian.ai",
+      "name": "Martian",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "unify.ai",
+      "name": "Unify",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "notdiamond.ai",
+      "name": "Not Diamond",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "koyeb.com",
+      "name": "Koyeb",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "beam.cloud",
+      "name": "Beam",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "salad.com",
+      "name": "Salad",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "shadeform.ai",
+      "name": "Shadeform",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "sfcompute.com",
+      "name": "SF Compute",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "exafunction.com",
+      "name": "Exafunction",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "deepinfra.com",
+      "name": "DeepInfra",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "novita.ai",
+      "name": "Novita AI",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "kluster.ai",
+      "name": "kluster.ai",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "parasail.io",
+      "name": "Parasail",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "gmicloud.com",
+      "name": "GMI Cloud",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "vultr.com",
+      "name": "Vultr",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "paperspace.com",
+      "name": "Paperspace",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "brev.dev",
+      "name": "Brev.dev",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "skypilot.co",
+      "name": "SkyPilot",
+      "category": "AI Infrastructure & Inference",
+      "segment": "AI Infra",
+      "tier": "infra"
+    },
+    {
+      "domain": "context.dev",
+      "name": "Context.dev",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "exa.ai",
+      "name": "Exa",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "tavily.com",
+      "name": "Tavily",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "firecrawl.dev",
+      "name": "Firecrawl",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "jina.ai",
+      "name": "Jina AI",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "apify.com",
+      "name": "Apify",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "brightdata.com",
+      "name": "Bright Data",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "oxylabs.io",
+      "name": "Oxylabs",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "scrapingbee.com",
+      "name": "ScrapingBee",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "zenrows.com",
+      "name": "ZenRows",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "zyte.com",
+      "name": "Zyte",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "diffbot.com",
+      "name": "Diffbot",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "parallel.ai",
+      "name": "Parallel Web Systems",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "linkup.so",
+      "name": "Linkup",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "valyu.ai",
+      "name": "Valyu",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "pinecone.io",
+      "name": "Pinecone",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "weaviate.io",
+      "name": "Weaviate",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "qdrant.tech",
+      "name": "Qdrant",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "milvus.io",
+      "name": "Milvus",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "zilliz.com",
+      "name": "Zilliz",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "trychroma.com",
+      "name": "Chroma",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "turbopuffer.com",
+      "name": "turbopuffer",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "lancedb.com",
+      "name": "LanceDB",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "marqo.ai",
+      "name": "Marqo",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "vespa.ai",
+      "name": "Vespa",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "typesense.org",
+      "name": "Typesense",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "meilisearch.com",
+      "name": "Meilisearch",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "algolia.com",
+      "name": "Algolia",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "elastic.co",
+      "name": "Elastic",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "mongodb.com",
+      "name": "MongoDB",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "supabase.com",
+      "name": "Supabase",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "neon.tech",
+      "name": "Neon",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "planetscale.com",
+      "name": "PlanetScale",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "turso.tech",
+      "name": "Turso",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "convex.dev",
+      "name": "Convex",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "upstash.com",
+      "name": "Upstash",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "redis.io",
+      "name": "Redis",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "clickhouse.com",
+      "name": "ClickHouse",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "motherduck.com",
+      "name": "MotherDuck",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "duckdb.org",
+      "name": "DuckDB",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "databricks.com",
+      "name": "Databricks",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "snowflake.com",
+      "name": "Snowflake",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "airbyte.com",
+      "name": "Airbyte",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "fivetran.com",
+      "name": "Fivetran",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "dbt.com",
+      "name": "dbt Labs",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "scale.com",
+      "name": "Scale AI",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "snorkel.ai",
+      "name": "Snorkel AI",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "labelbox.com",
+      "name": "Labelbox",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "cleanlab.ai",
+      "name": "Cleanlab",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "unstructured.io",
+      "name": "Unstructured",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "reducto.ai",
+      "name": "Reducto",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "chunkr.ai",
+      "name": "Chunkr",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "docling.ai",
+      "name": "Docling",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "extend.ai",
+      "name": "Extend",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "sensible.so",
+      "name": "Sensible",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "docsumo.com",
+      "name": "Docsumo",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "mem0.ai",
+      "name": "Mem0",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "zep.ai",
+      "name": "Zep",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "letta.com",
+      "name": "Letta",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "supermemory.ai",
+      "name": "Supermemory",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "vectara.com",
+      "name": "Vectara",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "ragie.ai",
+      "name": "Ragie",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "carbon.ai",
+      "name": "Carbon",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "kapa.ai",
+      "name": "kapa.ai",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "mintlify.com",
+      "name": "Mintlify",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "readme.com",
+      "name": "ReadMe",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "gitbook.com",
+      "name": "GitBook",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "fern.build",
+      "name": "Fern",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "scalar.com",
+      "name": "Scalar",
+      "category": "Vector, Data & RAG",
+      "segment": "AI Data & Search",
+      "tier": "infra"
+    },
+    {
+      "domain": "elevenlabs.io",
+      "name": "ElevenLabs",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "cartesia.ai",
+      "name": "Cartesia",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "deepgram.com",
+      "name": "Deepgram",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "assemblyai.com",
+      "name": "AssemblyAI",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "gladia.io",
+      "name": "Gladia",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "speechmatics.com",
+      "name": "Speechmatics",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "play.ht",
+      "name": "PlayHT",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "resemble.ai",
+      "name": "Resemble AI",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "murf.ai",
+      "name": "Murf AI",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "hume.ai",
+      "name": "Hume AI",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "vapi.ai",
+      "name": "Vapi",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "retellai.com",
+      "name": "Retell AI",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "bland.ai",
+      "name": "Bland AI",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "livekit.io",
+      "name": "LiveKit",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "daily.co",
+      "name": "Daily",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "pipecat.ai",
+      "name": "Pipecat",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "millis.ai",
+      "name": "Millis AI",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "synthflow.ai",
+      "name": "Synthflow",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "tavus.io",
+      "name": "Tavus",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "heygen.com",
+      "name": "HeyGen",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "synthesia.io",
+      "name": "Synthesia",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "d-id.com",
+      "name": "D-ID",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "runwayml.com",
+      "name": "Runway",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "pika.art",
+      "name": "Pika",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "lumalabs.ai",
+      "name": "Luma AI",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "klingai.com",
+      "name": "Kling AI",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "hailuoai.video",
+      "name": "Hailuo AI",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "hedra.com",
+      "name": "Hedra",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "sync.so",
+      "name": "Sync",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "captions.ai",
+      "name": "Captions",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "descript.com",
+      "name": "Descript",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "opus.pro",
+      "name": "OpusClip",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "kapwing.com",
+      "name": "Kapwing",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "suno.com",
+      "name": "Suno",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "udio.com",
+      "name": "Udio",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "mubert.com",
+      "name": "Mubert",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "leonardo.ai",
+      "name": "Leonardo.AI",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "civitai.com",
+      "name": "Civitai",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "playground.com",
+      "name": "Playground",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "krea.ai",
+      "name": "Krea",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "magnific.ai",
+      "name": "Magnific",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "freepik.com",
+      "name": "Freepik",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "photoroom.com",
+      "name": "Photoroom",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "remove.bg",
+      "name": "remove.bg",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "gamma.app",
+      "name": "Gamma",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "tome.app",
+      "name": "Tome",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "beautiful.ai",
+      "name": "Beautiful.ai",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "chroniclehq.com",
+      "name": "Chronicle",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "granola.ai",
+      "name": "Granola",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "otter.ai",
+      "name": "Otter.ai",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "fireflies.ai",
+      "name": "Fireflies.ai",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "fathom.video",
+      "name": "Fathom",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "tldv.io",
+      "name": "tl;dv",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "circleback.ai",
+      "name": "Circleback",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "wisprflow.ai",
+      "name": "Wispr Flow",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "superwhisper.com",
+      "name": "superwhisper",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "talonvoice.com",
+      "name": "Talon",
+      "category": "Voice, Video & Multimodal",
+      "segment": "Multimodal AI",
+      "tier": "vertical-ai"
+    },
+    {
+      "domain": "braintrust.dev",
+      "name": "Braintrust",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "langfuse.com",
+      "name": "Langfuse",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "arize.com",
+      "name": "Arize AI",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "galileo.ai",
+      "name": "Galileo",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "patronus.ai",
+      "name": "Patronus AI",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "lakera.ai",
+      "name": "Lakera",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "guardrailsai.com",
+      "name": "Guardrails AI",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "confident-ai.com",
+      "name": "Confident AI",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "promptfoo.dev",
+      "name": "Promptfoo",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "humanloop.com",
+      "name": "Humanloop",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "langwatch.ai",
+      "name": "LangWatch",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "agenta.ai",
+      "name": "Agenta",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "maxim.ai",
+      "name": "Maxim AI",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "traceloop.com",
+      "name": "Traceloop",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "honeycomb.io",
+      "name": "Honeycomb",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "datadoghq.com",
+      "name": "Datadog",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "sentry.io",
+      "name": "Sentry",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "posthog.com",
+      "name": "PostHog",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "statsig.com",
+      "name": "Statsig",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "launchdarkly.com",
+      "name": "LaunchDarkly",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "grafana.com",
+      "name": "Grafana",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "axiom.co",
+      "name": "Axiom",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "betterstack.com",
+      "name": "Better Stack",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "highlight.io",
+      "name": "Highlight.io",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "logfire.dev",
+      "name": "Pydantic Logfire",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "lunary.ai",
+      "name": "Lunary",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "opik.com",
+      "name": "Comet Opik",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "giskard.ai",
+      "name": "Giskard",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "robustintelligence.com",
+      "name": "Robust Intelligence",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "arthur.ai",
+      "name": "Arthur AI",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "fiddler.ai",
+      "name": "Fiddler AI",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "whylabs.ai",
+      "name": "WhyLabs",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "protectai.com",
+      "name": "Protect AI",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "hiddenlayer.com",
+      "name": "HiddenLayer",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "calypsoai.com",
+      "name": "CalypsoAI",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "haizelabs.com",
+      "name": "Haize Labs",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "irregulabs.com",
+      "name": "Irregular",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "metr.org",
+      "name": "METR",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "apolloresearch.ai",
+      "name": "Apollo Research",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "arc.org",
+      "name": "Alignment Research Center",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "redwoodresearch.org",
+      "name": "Redwood Research",
+      "category": "Eval, Safety & Observability",
+      "segment": "AI Evals & Guardrails",
+      "tier": "devtools"
+    },
+    {
+      "domain": "vercel.com",
+      "name": "Vercel",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "netlify.com",
+      "name": "Netlify",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "cloudflare.com",
+      "name": "Cloudflare",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "fly.io",
+      "name": "Fly.io",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "railway.com",
+      "name": "Railway",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "render.com",
+      "name": "Render",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "deno.com",
+      "name": "Deno",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "bun.sh",
+      "name": "Bun",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "nodejs.org",
+      "name": "Node.js",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "e2b.dev",
+      "name": "E2B",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "daytona.io",
+      "name": "Daytona",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "sprites.dev",
+      "name": "Sprites",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "codesandbox.io",
+      "name": "CodeSandbox",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "gitpod.io",
+      "name": "Gitpod",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "coder.com",
+      "name": "Coder",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "linear.app",
+      "name": "Linear",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "raycast.com",
+      "name": "Raycast",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "figma.com",
+      "name": "Figma",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "framer.com",
+      "name": "Framer",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "webflow.com",
+      "name": "Webflow",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "rive.app",
+      "name": "Rive",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "spline.design",
+      "name": "Spline",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "stripe.com",
+      "name": "Stripe",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "polar.sh",
+      "name": "Polar",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "paddle.com",
+      "name": "Paddle",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "lemonsqueezy.com",
+      "name": "Lemon Squeezy",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "autumn.dev",
+      "name": "Autumn",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "lago.dev",
+      "name": "Lago",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "orb.com",
+      "name": "Orb",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "metronome.com",
+      "name": "Metronome",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "clerk.com",
+      "name": "Clerk",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "workos.com",
+      "name": "WorkOS",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "stytch.com",
+      "name": "Stytch",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "descope.com",
+      "name": "Descope",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "better-auth.com",
+      "name": "Better Auth",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "unkey.com",
+      "name": "Unkey",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "zuplo.com",
+      "name": "Zuplo",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "konghq.com",
+      "name": "Kong",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "resend.com",
+      "name": "Resend",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "loops.so",
+      "name": "Loops",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "knock.app",
+      "name": "Knock",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "novu.co",
+      "name": "Novu",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "dub.co",
+      "name": "Dub",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "cal.com",
+      "name": "Cal.com",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "plain.com",
+      "name": "Plain",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "pylon.com",
+      "name": "Pylon",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "documenso.com",
+      "name": "Documenso",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "twenty.com",
+      "name": "Twenty",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "attio.com",
+      "name": "Attio",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "clay.com",
+      "name": "Clay",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "infisical.com",
+      "name": "Infisical",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "doppler.com",
+      "name": "Doppler",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "1password.com",
+      "name": "1Password",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "tailscale.com",
+      "name": "Tailscale",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "ngrok.com",
+      "name": "ngrok",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "github.com",
+      "name": "GitHub",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "gitlab.com",
+      "name": "GitLab",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "bitbucket.org",
+      "name": "Bitbucket",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "linearb.io",
+      "name": "LinearB",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "tinybird.co",
+      "name": "Tinybird",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "sst.dev",
+      "name": "SST",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "effect.website",
+      "name": "Effect",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "trpc.io",
+      "name": "tRPC",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "drizzle.team",
+      "name": "Drizzle ORM",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "prisma.io",
+      "name": "Prisma",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "shadcn.com",
+      "name": "shadcn/ui",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "tailwindcss.com",
+      "name": "Tailwind CSS",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "nextjs.org",
+      "name": "Next.js",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "astro.build",
+      "name": "Astro",
+      "category": "Developer Tools & Cloud",
+      "segment": "Modern DevTools",
+      "tier": "devtools"
+    },
+    {
+      "domain": "ycombinator.com",
+      "name": "Y Combinator",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "glean.com",
+      "name": "Glean",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "harvey.ai",
+      "name": "Harvey",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "hebbia.com",
+      "name": "Hebbia",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "elicit.com",
+      "name": "Elicit",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "consensus.app",
+      "name": "Consensus",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "scite.ai",
+      "name": "scite",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "notion.so",
+      "name": "Notion",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "coda.io",
+      "name": "Coda",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "craft.do",
+      "name": "Craft",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "mem.ai",
+      "name": "Mem",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "reflect.app",
+      "name": "Reflect",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "dust.tt",
+      "name": "Dust",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "sanity.io",
+      "name": "Sanity",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "sierra.ai",
+      "name": "Sierra",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "decagon.ai",
+      "name": "Decagon",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "intercom.com",
+      "name": "Intercom",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "zendesk.com",
+      "name": "Zendesk",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "ada.cx",
+      "name": "Ada",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "forethought.ai",
+      "name": "Forethought",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "kustomer.com",
+      "name": "Kustomer",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "polyai.com",
+      "name": "PolyAI",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "happyrobot.ai",
+      "name": "HappyRobot",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "artisans.co",
+      "name": "Artisan",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "11x.ai",
+      "name": "11x",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "regie.ai",
+      "name": "Regie.ai",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "unifygtm.com",
+      "name": "Unify",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "commonsense.ai",
+      "name": "Common Room",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "koala.sh",
+      "name": "Koala",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "jasper.ai",
+      "name": "Jasper",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "copy.ai",
+      "name": "Copy.ai",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "typeface.ai",
+      "name": "Typeface",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "pitch.com",
+      "name": "Pitch",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "hex.tech",
+      "name": "Hex",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "julius.ai",
+      "name": "Julius AI",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "equals.com",
+      "name": "Equals",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "causal.app",
+      "name": "Causal",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "pigment.com",
+      "name": "Pigment",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "runway.com",
+      "name": "Runway Finance",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "brex.com",
+      "name": "Brex",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "ramp.com",
+      "name": "Ramp",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "mercury.com",
+      "name": "Mercury",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "rho.co",
+      "name": "Rho",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "puzzle.io",
+      "name": "Puzzle",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "camp.ai",
+      "name": "Campfire",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "rillet.com",
+      "name": "Rillet",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "digits.com",
+      "name": "Digits",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "numeric.io",
+      "name": "Numeric",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "ironcladapp.com",
+      "name": "Ironclad",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "robinai.com",
+      "name": "Robin AI",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "spellbook.legal",
+      "name": "Spellbook",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "evenup.com",
+      "name": "EvenUp",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "legora.com",
+      "name": "Legora",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "casetext.com",
+      "name": "Casetext",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "norm.ai",
+      "name": "Norm Ai",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "vanta.com",
+      "name": "Vanta",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "drata.com",
+      "name": "Drata",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "secureframe.com",
+      "name": "Secureframe",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "delve.co",
+      "name": "Delve",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "aikido.dev",
+      "name": "Aikido Security",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "semgrep.dev",
+      "name": "Semgrep",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "snyk.io",
+      "name": "Snyk",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "socket.dev",
+      "name": "Socket",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "wiz.io",
+      "name": "Wiz",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "orca.security",
+      "name": "Orca Security",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "chainguard.dev",
+      "name": "Chainguard",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "abridge.com",
+      "name": "Abridge",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "ambiencehealthcare.com",
+      "name": "Ambience Healthcare",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "nabla.com",
+      "name": "Nabla",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "hippocraticai.com",
+      "name": "Hippocratic AI",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "openbb.co",
+      "name": "OpenBB",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "koyfin.com",
+      "name": "Koyfin",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "alphawatch.ai",
+      "name": "AlphaWatch AI",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "rogo.ai",
+      "name": "Rogo",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "blueflame.ai",
+      "name": "BlueFlame AI",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "anysphere.inc",
+      "name": "Anysphere",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "magic.school",
+      "name": "MagicSchool AI",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "khanacademy.org",
+      "name": "Khan Academy",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "speak.com",
+      "name": "Speak",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "duolingo.com",
+      "name": "Duolingo",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "mercor.com",
+      "name": "Mercor",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "turing.com",
+      "name": "Turing",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "scale.ai",
+      "name": "Scale",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "micro1.ai",
+      "name": "micro1",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "converge.ai",
+      "name": "Converge",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "pareto.ai",
+      "name": "Pareto",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "surgehq.ai",
+      "name": "Surge AI",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "gumroad.com",
+      "name": "Gumroad",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "beehiiv.com",
+      "name": "beehiiv",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "substack.com",
+      "name": "Substack",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "ghost.org",
+      "name": "Ghost",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "zapier.com",
+      "name": "Zapier",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "make.com",
+      "name": "Make",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "workato.com",
+      "name": "Workato",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "tray.ai",
+      "name": "Tray.ai",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "airtable.com",
+      "name": "Airtable",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "smartsheet.com",
+      "name": "Smartsheet",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "monday.com",
+      "name": "monday.com",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "clickup.com",
+      "name": "ClickUp",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "asana.com",
+      "name": "Asana",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "shortcut.com",
+      "name": "Shortcut",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "plane.so",
+      "name": "Plane",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "height.app",
+      "name": "Height",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "loom.com",
+      "name": "Loom",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "miro.com",
+      "name": "Miro",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    },
+    {
+      "domain": "whimsical.com",
+      "name": "Whimsical",
+      "category": "YC & Vertical AI Apps",
+      "segment": "YC 2024-2026 & Vertical",
+      "tier": "yc-recent"
+    }
+  ]
+}
